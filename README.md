@@ -14,7 +14,7 @@ Tipo de problema: regresion supervisada (variable objetivo: precio, EUR/mes).
 
 ## 3. Instalacion del entorno
 ```bash
-git 
+git https://github.com/RONVTX/alquiler-sevilla-ml.git
 cd alquiler-sevilla-ml
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
