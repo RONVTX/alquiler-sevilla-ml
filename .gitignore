@@ -1,0 +1,51 @@
+# --- Entornos virtuales ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Cache y artefactos de Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# --- Configuracion de IDEs y editores ---
+.vscode/
+.idea/
+*.sublime-workspace
+.spyderproject
+
+# --- Ficheros temporales y del sistema ---
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# --- Modelos entrenados ---
+models/*
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.onnx
+
+# --- Datos (se documentan, no se versionan) ---
+data/raw/*
+data/interim/*
+data/processed/*
+data/external/*
+
+# --- Secretos y credenciales ---
+.env
+*.key
+
+# --- Excepciones: mantener la estructura de carpetas y docs ---
+!models/.gitkeep
+!data/**/.gitkeep
+!data/README.md
